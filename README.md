@@ -1,16 +1,13 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Redin00/Redin00** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Redinn 🍋
 
-Here are some ideas to get you started:
+💡 Brainstorming ideas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![redinn.dev](https://img.shields.io/static/v1?label=redinn.dev&message=%20&color=green&style=flat-square)](https://redinn.dev/)
+[![prognitored@proton.me](https://img.shields.io/static/v1?label=Contact&message=%20&color=red&logo=gmail&style=flat-square&logoColor=white)](mailto:prognitored@proton.me)
+![Profile views](https://komarev.com/ghpvc/?username=redinn-dev&style=flat-square&color=orange)
+
+<img src="https://github-stats-extended.vercel.app/api?username=redin00&show_icons=true&theme=tokyonight" alt="Redinn's GitHub stats">
+
+</div>
